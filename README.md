@@ -2,6 +2,8 @@
 
 Este repositorio demonstra um projeto pratico de `skills`, `agents` e `harness engineering` no contexto de **academia e planejamento de treino**. A proposta foi organizada para simular um sistema de apoio ao praticante que ajuda a montar treinos, detectar risco de sobrecarga e revisar a qualidade das recomendacoes geradas.
 
+**Feito por Marcelo, Milton e Arthur Zanon**
+
 ## Contexto escolhido
 
 O contexto escolhido foi **academia/fitness**, com foco em pessoas que precisam:
