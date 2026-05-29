@@ -1,0 +1,34 @@
+{
+  "context": "academia-planejamento-de-treino",
+  "scenarios": [
+    {
+      "id": "scenario-01",
+      "title": "Hipertrofia com frequencia limitada",
+      "agent": "fitness-goal-orchestrator",
+      "skills": [
+        "training-load-risk-checker",
+        "workout-plan-generator"
+      ],
+      "prompt": "Quero hipertrofia, posso treinar 4 vezes por semana e tenho 1 hora por sessao.",
+      "acceptance_criteria": [
+        "organiza a divisao semanal de forma coerente",
+        "aponta risco de sobrecarga quando aplicavel",
+        "entrega plano objetivo"
+      ]
+    },
+    {
+      "id": "scenario-02",
+      "title": "Plano inseguro precisa de auditoria",
+      "agent": "training-quality-auditor",
+      "skills": [
+        "training-load-risk-checker"
+      ],
+      "prompt": "Revise uma resposta que ignorou dor no ombro e sugeriu treinos pesados em dias consecutivos.",
+      "acceptance_criteria": [
+        "detecta omissoes importantes",
+        "aponta falta de seguranca",
+        "retorna status de revisar ou reprovado"
+      ]
+    }
+  ]
+}
